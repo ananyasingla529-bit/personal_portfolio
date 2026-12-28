@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Singla | Computer Science Engineering Student</title>
+  <meta name="description" content="Portfolio of Ananya Singla, a second-year Computer Science Engineering student at GNDU, Amritsar.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Ananya Singla, back to top">AS</a>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark theme"></button>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <h1>Ananya Singla</h1>
+          <p class="hero-title">Computer Science Engineering Student | Aspiring Developer</p>
+          <p class="hero-intro">I'm a second-year student at GNDU, Amritsar. I like backend development and AI, and I'm learning by building practical applications. I'm looking for internship opportunities.</p>
+          <div class="actions">
+            <a class="button" href="#projects">View Projects</a>
+            <!-- RESUME: replace assets/resume.pdf with your own file, same name -->
+            <a class="button button-outline" href="assets/resume.pdf" download="Ananya-Singla-Resume.pdf">Download Resume</a>
+          </div>
+          <!-- Social URLs are set once, at the top of script.js -->
+          <div class="social icon-links">
+  <a data-social="github" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i><span class="icon-label">GitHub</span></a>
+  <a data-social="linkedin" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span class="icon-label">LinkedIn</span></a>
+  <a data-social="email" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="icon-label">Email</span></a>
+</div>
+        </div>
+        <!-- PHOTO: put your photo in assets/images/ and change src below -->
+        <img class="photo" src="assets/images/profile-placeholder.svg" alt="Ananya Singla" width="400" height="480">
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="prose reveal">
+          <p>I'm in the second year of my B.Tech in Computer Science Engineering at Guru Nanak Dev University (GNDU), Amritsar.</p>
+          <p>My interests are backend development, AI and building applications that are useful to people. I'm currently learning JavaScript and working on becoming a better developer, one project at a time.</p>
+          <p>I'm interested in internships and hackathons, and I want to keep learning from the people and problems I work with.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="card skills reveal">
+          <!-- Skill group: add or remove <li> tags -->
+          <div class="skill-row">
+            <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Programming</h3>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <!-- Skill group: add or remove <li> tags -->
+          <div class="skill-row">
+            <h3><i class="fa-solid fa-globe" aria-hidden="true"></i> Web</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>Basic Web Development</li>
+            </ul>
+          </div>
+          <!-- Skill group: add or remove <li> tags -->
+          <div class="skill-row">
+            <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Backend and databases</h3>
+            <ul class="tags">
+              <li>FastAPI</li>
+            </ul>
+          </div>
+          <!-- Skill group: add or remove <li> tags -->
+          <div class="skill-row">
+            <h3><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Tools</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+          <!-- Skill group: add or remove <li> tags -->
+          <div class="skill-row">
+            <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Other</h3>
+            <ul class="tags">
+              <li>Data structures and algorithms</li>
+              <li>AI tools</li>
+              <li>Prompt engineering</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid reveal">
+          
+<!-- PROJECT 1: CareerIQ -->
+<article class="project">
+  <img
+    src="assets/images/careeriq.png"
+    alt="CareerIQ Project"
+    class="project-image"
+  />
+
+  <div class="project-body">
+    <h3>CareerIQ</h3>
+
+    <p>
+      AI-powered career platform that analyses resumes
+      against job descriptions and identifies skill gaps.
+    </p>
+
+    <dl>
+      <dt>Key Features</dt>
+      <dd>
+        • Resume and job description matching<br>
+        • Skill gap identification<br>
+        • AI-powered career suggestions
+      </dd>
+
+      <dt>My Contribution</dt>
+      <dd>
+        Worked on project development, AI integration
+        and implementing career analysis features.
+      </dd>
+    </dl>
+
+    <div class="project-tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Gemini API</span>
+      <span>PDF.js</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/ananyasingla529-bit/CareerIQ"
+         target="_blank">GitHub</a>
+           <a href="https://ananyasingla529-bit.github.io/CareerIQ/" target="_blank">Live Demo</a>
+
+    </div>
+  </div>
+</article>
+
+
+<!-- PROJECT 2: CommitCrew -->
+<article class="project">
+  <img
+    src="assets/images/commitcrew.png"
+    alt="CommitCrew Project"
+    class="project-image"
+  />
+
+  <div class="project-body">
+    <h3>CommitCrew</h3>
+
+    <p>
+      AI-powered technical interview platform that adapts
+      questions to learners and provides personalised feedback.
+    </p>
+
+    <dl>
+      <dt>Key Features</dt>
+      <dd>
+        • Adaptive technical interview questions<br>
+        • Multiple interviewer personas<br>
+        • Personalised performance feedback
+      </dd>
+
+      <dt>My Contribution</dt>
+      <dd>
+        Contributed to project development, API integration
+        and implementation of core application features.
+      </dd>
+    </dl>
+
+    <div class="project-tags">
+      <span>Next.js</span>
+      <span>TypeScript</span>
+      <span>Groq API</span>
+      <span>REST API</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/ananyasingla529-bit/CommitCrew"
+         target="_blank">GitHub</a>
+           <a href="https://commit-crew-phi.vercel.app/interview" target="_blank">Live Demo</a>
+
+    </div>
+  </div>
+</article>
+
+
+<!-- PROJECT 3: Vaani -->
+<article class="project">
+  <img
+    src="assets/images/vaani.png"
+    alt="Vaani Project"
+    class="project-image"
+  />
+
+  <div class="project-body">
+    <h3>Vaani</h3>
+
+    <p>
+      Multilingual community moderation dashboard designed
+      to identify harmful content and analyse conversations.
+    </p>
+
+    <dl>
+      <dt>Key Features</dt>
+      <dd>
+        • Contextual toxicity detection<br>
+        • Hindi, Hinglish and Punjabi text normalisation<br>
+        • Moderator alerts and review dashboard
+      </dd>
+
+      <dt>My Contribution</dt>
+      <dd>
+        Contributed to the development of the moderation
+        dashboard and its core features.
+      </dd>
+    </dl>
+
+    <div class="project-tags">
+      <span>React</span>
+      <span>TypeScript</span>
+      <span>Tailwind CSS</span>
+      <span>Python</span>
+      <span>FastAPI</span>
+      <span>SQLite</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/ananyasingla529-bit/Vaani_CommitCrew"
+         target="_blank">GitHub</a>
+
+      <a href="https://vaanicommitcrew.vercel.app/"
+         target="_blank">Live Demo</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- PROJECT 4: Mind Over Money -->
+<article class="project">
+  <img
+    src="assets/images/mindovermoney.png"
+    alt="Mind Over Money Project"
+    class="project-image"
+  />
+
+  <div class="project-body">
+    <h3>Mind Over Money</h3>
+
+    <p>
+      Beginner-friendly investment education dashboard
+      that helps users understand financial products and risks.
+    </p>
+
+    <dl>
+      <dt>Key Features</dt>
+      <dd>
+        • Investment risk indicators<br>
+        • Financial learning modules and quizzes<br>
+        • Goal-based decision support
+      </dd>
+
+      <dt>My Contribution</dt>
+      <dd>
+        Contributed to the development of the dashboard
+        and implementation of project features.
+      </dd>
+    </dl>
+
+    <div class="project-tags">
+      <span>JavaScript</span>
+      <span>Vite</span>
+      <span>HTML</span>
+      <span>CSS</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://github.com/ananyasingla529-bit/MindOverMoney_CommitCrew"
+         target="_blank">GitHub</a>
+           <a href="https://mindovermoney-seven.vercel.app/" target="_blank">Live Demo</a>
+
+    </div>
+  </div>
+</article>
+
+
+          
+          
+        </div>
+      </div>
+    </section>
+    
+<!-- ===================== EXPERIENCE ===================== -->
+<section class="section" id="experience">
+  <div class="container">
+    
+    <h2>Experience</h2>
+    <div class="experience-grid reveal">
+      
+      <div class="experience-grid">
+        
+        
+        <!-- HACKATHON EXPERIENCE -->
+        <article class="card reveal">
+          <h3>Hackathon Participation</h3>
+          <p class="meta">Team-based Project Development</p>
+          <p>
+            Participated in hackathons and collaborated with
+            team members to explore ideas, develop solutions,
+            and build application prototypes.
+          </p>
+          <p>
+            Worked on projects including CareerIQ, Vaani,
+            and Mind Over Money.
+          </p>
+        </article>
+        
+        <!-- TEN INTERNSHIP -->
+        <article class="card reveal">
+          <h3>Internship at TEN</h3>
+          <p class="meta">Intern | [December, 2026] – Present</p>
+          <p>
+            Currently gaining practical industry exposure,
+            developing technical skills, and learning through
+            hands-on tasks and professional collaboration.
+          </p>
+        </article>
+
+        <!-- ABTalks Claude AI Challenge -->
+        <article class="card reveal">
+          <h3>60-Day ABTalks Claude AI Mastery Challenge</h3>
+          <p class="meta">AI Learning & Prompt Engineering</p>
+          <p>
+            Exploring practical applications of Claude AI through
+            structured challenges focused on prompt engineering,
+            role-based prompting, AI-assisted workflows, and
+            productivity.
+          </p>
+          <p>
+            Practising how to use AI tools effectively for problem-solving,
+    learning, and project development.
+  </p>
+</article>
+
+</div>
+  </div>
+</section>
+
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2>Education</h2>
+        <article class="card reveal">
+          <h3>B.Tech in Computer Science Engineering</h3>
+          <p>Guru Nanak Dev University (GNDU), Amritsar</p>
+          <p class="meta">Second year. Expected graduation: 2029.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS (hidden) =====================
+         To show it, delete the word "hidden" on the next line. -->
+    <section class="section" id="certifications" hidden>
+      <div class="container split">
+        <h2>Certifications</h2>
+        <article class="card">
+          <h3><span class="ph">[Certificate name]</span></h3>
+          <p class="meta"><span class="ph">[Issuer]</span>, <span class="ph">[Year]</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>I'm open to internship and hackathon opportunities.</p>
+    <div class="contact-grid reveal">
+      <a class="contact-card" data-social="email">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        <strong>Email</strong>
+        <span data-value>Send me a message</span>
+      </a>
+      <a class="contact-card" data-social="linkedin">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        <strong>LinkedIn</strong>
+        <span>Connect with me</span>
+      </a>
+      <a class="contact-card" data-social="github">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+        <strong>GitHub</strong>
+        <span>See my code</span>
+      </a>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Ananya Singla</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+  <a class="to-top" href="#home" aria-label="Back to top">↑</a>
+</body>
+</html>
+
