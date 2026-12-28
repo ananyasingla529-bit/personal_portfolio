@@ -584,3 +584,24 @@ html:not(.icons-ready) i[class*="fa-"] { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .chip, .typed::after { animation: none; }
 }
+
+
+/* ===== LOGO BADGE ===== */
+.logo {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 1.25rem;
+  box-shadow: 4px 4px 0 var(--color-sage);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.logo:hover {
+  color: var(--color-bg);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--color-sage);
+}
