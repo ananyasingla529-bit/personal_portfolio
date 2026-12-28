@@ -159,3 +159,11 @@ document.querySelectorAll(".project-links a").forEach((link) => {
   icon.setAttribute("aria-hidden", "true");
   link.prepend(icon, " ");
 });
+
+<div class="live-desk">
+  <img src="assets/images/profile-placeholder.png" alt="A desk with a laptop showing code">
+  <div class="screen" aria-hidden="true"><pre class="typed"></pre></div>
+  <span class="chip chip-1">Python</span>
+  <span class="chip chip-2">FastAPI</span>
+  <span class="chip chip-3">AI</span>
+</div>
