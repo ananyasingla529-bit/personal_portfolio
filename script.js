@@ -144,26 +144,39 @@ window.addEventListener("load", () => {
     .catch(() => {}); // loading failed, so the names stay
 });
 
-/* ===== BACK TO TOP ===== */
-const toTop = document.querySelector(".to-top");
-window.addEventListener("scroll", () => {
-  toTop.classList.toggle("show", window.scrollY > 500);
-}, { passive: true });
+/* ===== TYPING ON THE LAPTOP ===== */
+(() => {
+  const screen = document.querySelector(".typed");
+  if (!screen) return;
 
-/* ===== ICONS ON PROJECT BUTTONS ===== */
-document.querySelectorAll(".project-links a").forEach((link) => {
-  const icon = document.createElement("i");
-  icon.className = link.href.includes("github.com")
-    ? "fa-brands fa-github"
-    : "fa-solid fa-arrow-up-right-from-square";
-  icon.setAttribute("aria-hidden", "true");
-  link.prepend(icon, " ");
-});
+  // Change the words here
+  const lines = [
+    "> whoami", "Ananya Singla",
+    "> learning", "JavaScript",
+    "> interests", "Backend + AI"
+  ];
+  const fullText = lines.join("\n");
 
-<div class="live-desk">
-  <img src="assets/images/profile-placeholder.png" alt="A desk with a laptop showing code">
-  <div class="screen" aria-hidden="true"><pre class="typed"></pre></div>
-  <span class="chip chip-1">Python</span>
-  <span class="chip chip-2">FastAPI</span>
-  <span class="chip chip-3">AI</span>
-</div>
+  function show(count) {
+    screen.textContent = "";
+    fullText.slice(0, count).split("\n").forEach((line, i) => {
+      const part = document.createElement("span");
+      if (line.startsWith(">")) part.className = "cmd";
+      part.textContent = (i ? "\n" : "") + line;
+      screen.append(part);
+    });
+  }
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    show(fullText.length);
+    return;
+  }
+
+  let count = 0;
+  (function type() {
+    show(count);
+    const finished = count === fullText.length;
+    count = finished ? 0 : count + 1;
+    setTimeout(type, finished ? 3000 : 90);
+  })();
+})();
